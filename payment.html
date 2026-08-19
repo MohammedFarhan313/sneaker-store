@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Payment - SoleX</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <h1 class="logo">SoleX</h1>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="cart.html">Cart 🛒</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- Payment Section -->
+    <section class="payment-section">
+
+        <h2>Secure Payment</h2>
+
+        <form id="payment-form">
+
+            <!-- Customer Details -->
+
+            <h3>Customer Details</h3>
+
+            <label for="name">Full Name</label>
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your full name"
+                required
+            >
+
+            <label for="email">Email</label>
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required
+            >
+
+            <label for="phone">Phone Number</label>
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Enter 10-digit phone number"
+                required
+            >
+
+
+            <!-- Address -->
+
+            <label for="address">Delivery Address</label>
+            <textarea
+                id="address"
+                placeholder="Enter your delivery address"
+                required
+            ></textarea>
+
+
+            <!-- Card Details -->
+
+            <h3>Card Details</h3>
+
+            <label for="card">Card Number</label>
+            <input
+                type="text"
+                id="card"
+                placeholder="Enter 16-digit card number"
+                maxlength="16"
+                required
+            >
+
+            <div class="card-row">
+
+                <div>
+                    <label for="expiry">Expiry Date</label>
+                    <input
+                        type="text"
+                        id="expiry"
+                        placeholder="MM/YY"
+                        required
+                    >
+                </div>
+
+                <div>
+                    <label for="cvv">CVV</label>
+                    <input
+                        type="password"
+                        id="cvv"
+                        placeholder="CVV"
+                        maxlength="3"
+                        required
+                    >
+                </div>
+
+            </div>
+
+
+            <button type="submit" class="pay-btn">
+                Pay Now
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <h2>SoleX</h2>
+
+        <p>Your style. Your sneakers. Your SoleX.</p>
+
+        <p class="copyright">
+            © 2026 SoleX. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

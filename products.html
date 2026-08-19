@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Products - SoleX</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <h1 class="logo">SoleX</h1>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="cart.html">Cart 🛒</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- Products Section -->
+    <section class="products-section">
+
+        <div class="products-heading">
+            <p>OUR COLLECTION</p>
+            <h2>Featured Sneakers</h2>
+        </div>
+
+
+        <div class="products-container">
+
+            <!-- Product 1 -->
+            <div class="product-card">
+
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80"
+                     alt="Red Sneaker">
+
+                <h3>Red Air Runner</h3>
+
+                <p class="price">₹4,999</p>
+
+                <button onclick="addToCart('Red Air Runner', 4999)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Product 2 -->
+            <div class="product-card">
+
+                <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=600&q=80"
+                     alt="White Sneaker">
+
+                <h3>Classic White</h3>
+
+                <p class="price">₹3,999</p>
+
+                <button onclick="addToCart('Classic White', 3999)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Product 3 -->
+            <div class="product-card">
+
+                <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=600&q=80"
+                     alt="Black Sneaker">
+
+                <h3>Urban Black</h3>
+
+                <p class="price">₹4,499</p>
+
+                <button onclick="addToCart('Urban Black', 4499)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Product 4 -->
+            <div class="product-card">
+
+                <img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=600&q=80"
+                     alt="Sports Sneaker">
+
+                <h3>Sport Pro</h3>
+
+                <p class="price">₹5,499</p>
+
+                <button onclick="addToCart('Sport Pro', 5499)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h2>SoleX</h2>
+
+        <p>Your style. Your sneakers. Your SoleX.</p>
+
+        <p class="copyright">
+            © 2026 SoleX. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
